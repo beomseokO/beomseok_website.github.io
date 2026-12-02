@@ -1,0 +1,1 @@
+Static demo. Upload the files to a separate GitHub repository and enable Pages from main / root. Counters are local to each browser and page, not global. No real ads or external network calls. For aggregate testing use a dedicated consent-aware analytics service with custom events, or an owned test backend. Publications use abbreviated entries rather than full author lists.
